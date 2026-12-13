@@ -1,2 +1,18 @@
-# hells-gate-ios
-Native iOS port of Hell's Gate Recomp (Dante's Inferno) for iPhone and iPad, powered by ARM64 static recompilation and MoltenVK. XBOX 360
+# Hell's Gate iOS
+
+Unofficial experimental native iOS adaptation of [Hell's Gate Recomp](https://github.com/florinp93/hells-gate-recomp), using ARM64 static recompilation, ReXGlue, SDL3 and MoltenVK.
+
+## Choose a development version
+
+| Version | Highlights |
+| --- | --- |
+| [R10 — Auto-Hide & FPS](r10/README.md) | Latest development version; automatic controller hiding, FPS display, save diagnostics and simplified launcher |
+| [R9 — Native Launcher](r9/README.md) | Alternative with manual hide/show controls and pre-launch graphics settings |
+
+## Requirements and status
+
+Development target: iOS 27.0+, ARM64. A lawfully obtained compatible Xbox 360 game image and matching title update are required. Earlier builds reached gameplay on a physical iPhone in user testing; R10 passed 27 component checks in a Simulator harness. Actual FPS, graphics effects and save/load still need physical-device verification.
+
+## Source companion
+
+This repository contains the original iOS-specific modules for the two development versions. Shared ISO import modules and the bundle template are in `common/ios/`. Upstream integration changes and separately acquired dependencies are required; a fresh clone is not a standalone buildable game. No compiled IPA, game assets, title-update binaries, generated game code or upstream artwork are distributed here. The original game and upstream projects retain their respective rights. This project is not affiliated with the original game's publisher.
